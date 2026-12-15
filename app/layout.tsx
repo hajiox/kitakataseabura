@@ -110,7 +110,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         {children}
         <Analytics />
-      </body>
+      <script src="/official-shop.js" defer /></body>
     </html>
   )
 }

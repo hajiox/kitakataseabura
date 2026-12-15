@@ -410,6 +410,20 @@ export default function Home() {
           <h2 className="text-xl md:text-2xl font-bold text-center text-foreground mb-12">
             {"ご購入はこちらから"}
           </h2>
+          <a
+            href="https://www.aizubrandhall.com/view/page/kitakataseabura"
+            target="_blank"
+            rel="noopener"
+            data-shop-position="purchase"
+            style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16, maxWidth: 850, margin: "16px auto 24px", padding: "15px 20px", borderRadius: 12, background: "#00634c", color: "#fff", lineHeight: 1.55, textAlign: "left", textDecoration: "none" }}
+          >
+            <span>
+              <strong style={{ display: "block", color: "#fff", fontSize: 17 }}>公式オンラインショップで見る</strong>
+              <span style={{ display: "block", color: "#effff9", fontSize: 14 }}>喜多方背脂醤油ラーメン　2食・6食・スープのみを選ぶ</span>
+              <small style={{ color: "#effff9", fontSize: 12 }}>公式店の価格・送料はリンク先でご確認ください。</small>
+            </span>
+            <span aria-hidden="true" style={{ fontSize: 23 }}>→</span>
+          </a>
           <div className="grid grid-cols-3 gap-8">
             <MallLink
               href="https://store.shopping.yahoo.co.jp/aizubrandhall/e42bcbcfae2.html"
