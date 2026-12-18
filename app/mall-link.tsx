@@ -2,6 +2,12 @@
 
 import { ReactNode } from 'react'
 
+declare global {
+  interface Window {
+    fbq?: (command: 'trackCustom', event: 'MallClick', data: { product: string }) => void
+  }
+}
+
 interface MallLinkProps {
   href: string
   children: ReactNode
