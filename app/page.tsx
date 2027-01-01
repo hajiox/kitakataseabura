@@ -338,7 +338,7 @@ export default function Home() {
                 <p className="text-sm text-muted-foreground mb-2">麺×2食 背脂醤油スープ×2食</p>
                 <p className="text-sm text-muted-foreground mb-4">まずはお試しにどうぞ</p>
                 <p className="text-2xl font-bold text-primary">
-                  1,200円<span className="text-sm font-normal">（税・送料込）</span>
+                  1,290円<span className="text-sm font-normal">（税・送料込）</span>
                 </p>
               </CardContent>
             </Card>
@@ -357,7 +357,7 @@ export default function Home() {
                 <p className="text-sm text-muted-foreground mb-2">麺×6食 背脂醤油スープ×6食</p>
                 <p className="text-sm text-muted-foreground mb-4">お得な6食！リピーターに人気</p>
                 <p className="text-2xl font-bold text-primary">
-                  3,200円<span className="text-sm font-normal">（税・送料込）</span>
+                  3,450円<span className="text-sm font-normal">（税・送料込）</span>
                 </p>
               </CardContent>
             </Card>
@@ -376,7 +376,7 @@ export default function Home() {
                 <p className="text-sm text-muted-foreground mb-2">140g大容量スープ×5食</p>
                 <p className="text-sm text-muted-foreground mb-4">お好みの麺と合わせて</p>
                 <p className="text-2xl font-bold text-primary">
-                  1,500円<span className="text-sm font-normal">（税・送料込）</span>
+                  1,580円<span className="text-sm font-normal">（税・送料込）</span>
                 </p>
               </CardContent>
             </Card>
